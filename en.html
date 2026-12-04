@@ -94,7 +94,7 @@
         <div class="work-in">
         <a class="work-shot" href="https://moraxxvi.github.io/gym-app/" target="_blank" rel="noopener">
           <span class="bar" aria-hidden="true"><i></i><i></i><i></i><u>moraxxvi.github.io/gym-app</u></span>
-          <img src="img/gym-app.jpg" alt="Three screens of the Gym for Beginners app: questionnaire, day-by-day workout plan and an exercise card with technique" width="1600" height="1000" loading="lazy">
+          <img src="img/gym-app.jpg" alt="Three screens of the Gym for Beginners app: today's plan, workout mode with a weight tip, and an exercise card with photos and a muscle map" width="1600" height="1000" loading="lazy">
         </a>
         <div class="work-text">
           <h3>Gym for Beginners <span class="tag">app</span></h3>
@@ -102,15 +102,45 @@
           <p class="work-why"><b>Problem.</b> A beginner walks into the gym with no idea where to start: which exercises to do, how many sets, and how not to get hurt. Good technique explanations are usually locked inside paid apps or only available in English.</p>
           <p>
             Answer five questions — experience, how often you can train, split,
-            goal and any injuries — and get a day-by-day workout plan with sets and reps.
-            Each of the 26 exercises has its technique and common mistakes explained in Russian,
-            and a log lets you record weights and reps. Works best on a phone.
+            goal and any injuries — and get one of 10 programs, or build your own.
+            During a workout the app walks you through set by set, runs a rest timer
+            and tells you when to add weight. All 53 exercises have photos, a muscle map,
+            technique and common mistakes in Russian. Progress shows up in a calendar and charts,
+            and an account keeps everything in the cloud, so nothing is lost when you change phones. It works offline too.
           </p>
-          <p class="work-stack">HTML, CSS, JavaScript — no frameworks</p>
-          <p class="work-stack">The screenshot shows sample log entries. The interface is in Russian.</p>
+          <p class="work-stack">HTML, CSS, JavaScript with no frameworks, Supabase for accounts and cloud sync</p>
+          <p class="work-stack">The screenshot shows the app's demo mode with made-up workouts. The interface is in Russian.</p>
           <p class="work-links">
             <a href="https://moraxxvi.github.io/gym-app/" target="_blank" rel="noopener">Open the app</a>
             <a href="https://github.com/moraxxvi/gym-app" target="_blank" rel="noopener">Code on GitHub</a>
+          </p>
+        </div>
+      </div>
+      </article>
+
+      <article class="work band-trainer">
+        <div class="work-in">
+        <a class="work-shot" href="https://moraxxvi.github.io/session-trainer/demo.html" target="_blank" rel="noopener">
+          <span class="bar" aria-hidden="true"><i></i><i></i><i></i><u>moraxxvi.github.io/session-trainer</u></span>
+          <img src="img/session-trainer.jpg" alt="Three screens of Exam Trainer: a subject page with past attempts, a question with a flowchart image and an explanation after answering, and a result with the mistakes" width="1600" height="1000" loading="lazy">
+        </a>
+        <div class="work-text">
+          <h3>Exam Trainer <span class="tag">for study</span></h3>
+          <p class="work-kind">Practice tests for exams, built from any study material</p>
+          <p class="work-why"><b>Problem.</b> Quiz services make you type every question by hand, and the useful features are often paid. Before exams I wanted to drop in the material and start practising right away, together with my whole class.</p>
+          <p>
+            Upload a question bank: screenshots, PDFs (even scans), Word files or plain text.
+            AI pulls out the questions and options, and you check and fix them before saving.
+            The site then builds 25- or 50-question tests scored out of 100, shuffles questions
+            and answers, keeps a history of attempts and lets you retry your mistakes. If the material
+            had no options, AI makes them up, and the screen always says they are approximate.
+            My class uses it to prepare for exams.
+          </p>
+          <p class="work-stack">HTML, CSS, JavaScript in a single file, pdf.js and mammoth for reading files. Runs on claude.ai: a shared database for the class and AI for parsing material.</p>
+          <p class="work-stack">The demo and screenshot use a made-up class and questions. AI parsing only works on claude.ai, so the demo comes with ready-made question banks. The class's real banks are not published. The interface is in Russian.</p>
+          <p class="work-links">
+            <a href="https://moraxxvi.github.io/session-trainer/demo.html" target="_blank" rel="noopener">Open the demo</a>
+            <a href="https://github.com/moraxxvi/session-trainer" target="_blank" rel="noopener">Code on GitHub</a>
           </p>
         </div>
       </div>
@@ -312,7 +342,7 @@
         </div>
         <div>
           <dt>Tools</dt>
-          <dd>Python: Telegram bots and FastAPI. Studied Node.js, Express and MongoDB. Google Apps Script for work tasks.</dd>
+          <dd>Python: Telegram bots and FastAPI. Studied Node.js, Express and MongoDB. Google Apps Script for work tasks. Supabase for accounts and cloud sync.</dd>
         </div>
         <div>
           <dt>Working with AI</dt>
